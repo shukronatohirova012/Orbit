@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Орбита: обсерватория под открытым небом</title>
+<meta name="claude:search" content="Сайт вымышленной обсерватории «Орбита» с ночами наблюдения за звёздами. Тёмно-синий дизайн с голубым свечением, 3D-орбита и анимации при прокрутке, программы, даты и демо-запись.">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0);--night:#0a0f17;--deep:#0d2444;--blue:#4f9bff;--ice:#bfe0ff;--text:#f1f6ff;--muted:#a9b9d0;--line:#ffffff33}
+*{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--night);color:var(--text);font:300 17px/1.55 Onest,system-ui,sans-serif}
+.w{max-width:1100px;margin:auto;padding:0 20px}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+h1,h2,h3{font-weight:400;line-height:1.1;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4.5vw,48px);margin-bottom:32px}
+h3{font-size:23px;margin-bottom:16px}
+.hero{background:radial-gradient(ellipse 45% 22% at 12% 6%,#fff,#bfe0ff99 35%,transparent 100%),radial-gradient(ellipse 90% 60% at 20% 0,#4f9bffcc,transparent 70%),var(--night)}
+nav{display:flex;justify-content:space-between;align-items:center;padding-top:24px;color:#07162c;font-weight:500}
+nav a:last-child{color:var(--text);font-weight:400}
+.hero .in{padding-top:clamp(180px,30vw,300px);padding-bottom:70px}
+h1{font-size:clamp(36px,6.5vw,76px);max-width:14ch}
+.hero p{max-width:52ch;color:var(--muted);margin:22px 0 30px}
+.btn{display:inline-block;padding:14px 28px;border:1px solid var(--ice);border-radius:8px;background:#4f9bff33;box-shadow:inset 0 0 24px #4f9bff88}
+.btn:hover{background:#4f9bff77}
+section{padding-top:80px;padding-bottom:10px}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));border:1px solid var(--line);border-radius:4px 20px}
+.duo>div{padding:32px}
+.duo>div+div{background:linear-gradient(#5aa7ff,#8fbdf0 30%,#12294a 85%,#0a0f17)}
+ul{list-style:none}
+li{position:relative;padding-left:22px;margin-top:12px}
+li:before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:9px;background:#fff;box-shadow:0 0 10px 3px var(--blue)}
+.frame{margin-top:80px;min-height:380px;display:flex;align-items:flex-end;padding:40px;border-radius:24px;background:var(--night);box-shadow:inset 0 0 25px #fff,inset 0 0 90px 25px var(--blue)}
+.frame h2{margin:0;font-size:clamp(32px,7vw,84px);text-shadow:0 0 30px var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.step{border:1px solid var(--line);border-radius:4px 16px;padding:22px;min-height:190px}
+.step:nth-child(odd){background:linear-gradient(150deg,#2f7fe8,#123a70 60%,#0a1526)}
+.step span{color:var(--ice);font-size:14px}
+.step h3{margin:30px 0 8px;font-size:21px}
+.step p{font-size:15px;color:#d3e0f3}
+footer{margin-top:90px;padding:80px 0;background:linear-gradient(var(--night),var(--deep));text-align:center}
+footer p{color:var(--muted);margin:-16px 0 28px}
+@media(max-width:600px){.frame{padding:24px;min-height:300px}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <nav class="w"><span>Орбита</span><a href="#book">Записаться</a></nav>
+ <div class="w in">
+  <h1>Увидьте кольца Сатурна своими глазами</h1>
+  <p>Частная обсерватория за городом: телескопы, тёмное небо и астроном, который всё покажет и объяснит.</p>
+  <a class="btn" href="#book">Выбрать ночь</a>
+ </div>
+</header>
+<div id="menu"><a href="#prog" data-m="0"></a><a href="#price" data-m="1"></a><a href="#games" data-m="2"></a><a href="#faq" data-m="3"></a><a href="#book" data-m="4"></a></div>
+<div class="run" aria-hidden="true"><div><span>Луна ✦ Сатурн ✦ Юпитер ✦ Туманности ✦ Галактики ✦ Астрофото ✦&nbsp;</span><span>Луна ✦ Сатурн ✦ Юпитер ✦ Туманности ✦ Галактики ✦ Астрофото ✦&nbsp;</span></div></div>
+<main class="w">
+ <section><h2>Путешествие за одну ночь</h2><div class="grid">
+  <div class="step"><span>Свет идёт около секунды</span><h3>Луна</h3><p>Кратеры и горы вдоль границы дня и ночи.</p></div>
+  <div class="step"><span>Больше часа</span><h3>Сатурн</h3><p>Кольца и крупнейший спутник, Титан.</p></div>
+  <div class="step"><span>Больше тысячи лет</span><h3>Туманность Ориона</h3><p>Облако газа, где рождаются звёзды.</p></div>
+  <div class="step"><span>Около 2,5 миллиона лет</span><h3>Галактика Андромеды</h3><p>Свет, который вышел в путь до появления нашего вида.</p></div>
+ </div></section>
+ <section id="fly"><div class="stage" role="img"><div class="pl moon"></div><div class="pl sat"><i></i><b></b><i></i></div><div class="pl jup"></div><h2 id="pn"></h2></div></section>
+ <div class="frame"><h2>Небо ближе, чем кажется</h2></div>
+ <section><h2>Программы</h2><div class="grid">
+  <div class="step"><span>2 часа</span><h3>Вечер для двоих</h3><p>Отдельный телескоп, пледы и горячий чай.</p></div>
+  <div class="step"><span>1,5 часа</span><h3>Семейный выезд</h3><p>Простые объяснения и карта неба для детей.</p></div>
+  <div class="step"><span>4 часа</span><h3>Ночь астрофотографии</h3><p>Учимся снимать звёзды и увозим свои кадры.</p></div>
+ </div></section>
+ <section><h2>Ближайшие ночи</h2><div class="duo">
+  <div><h3>Январь 2027</h3><ul><li>9 января: тёмное небо, туманности и галактики</li><li>16 января: Луна и Сатурн</li><li>30 января: Юпитер и его спутники</li></ul></div>
+  <div><h3>Перед поездкой</h3><ul><li>Оденьтесь теплее, чем кажется нужным</li><li>Приезжайте за 20 минут, чтобы глаза привыкли к темноте</li><li>При облаках переносим на другую дату</li></ul></div>
+ </div></section>
+<section><h2 data-g="0"></h2><p data-g="1"></p><div id="scope" class="sky"></div><p id="found" role="status"></p></section>
+ <section><h2 data-g="2"></h2><p data-g="3"></p><svg id="dip" class="sky" viewBox="0 0 370 230"></svg><p id="dmsg" role="status"></p><button type="button" class="btn" id="again" data-g="4"></button></section>
+<section id="solar"><h2 data-s="0"></h2><p data-s="1"></p><canvas id="sys" role="img"></canvas></section>
+ <section id="price"><h2 data-m="1"></h2><div class="grid">
+ <div class="step"><h3 data-m="5"></h3><p data-m="6"></p></div>
+ <div class="step"><h3 data-m="7"></h3><p data-m="8"></p></div>
+ <div class="step"><h3 data-m="9"></h3><p data-m="10"></p></div></div><p data-m="11"></p></section>
+ <section id="faq"><h2 data-m="3"></h2>
+ <details><summary data-m="12"></summary><p data-m="13"></p></details>
+ <details><summary data-m="14"></summary><p data-m="15"></p></details>
+ <details><summary data-m="16"></summary><p data-m="17"></p></details></section>
+</main>
+<footer id="book">
+ <div class="w"><h2>Выберите свою ночь</h2><p>Укажите дату и число гостей.</p>
+  <div class="pick"><label>Дата <select id="d"><option>9 января</option><option>16 января</option><option>30 января</option></select></label>
+  <label>Гостей <input id="g" type="number" min="1" max="10" value="2"></label></div>
+  <button class="btn" type="button" id="go">Записаться</button>
+  <div id="ok" role="status"></div></div>
+</footer>
+<style>
+.pick{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-bottom:20px}
+select,input,button.btn{font:inherit;color:var(--text)}
+select,input{background:var(--night);border:1px solid var(--line);border-radius:8px;padding:10px;margin-left:6px}
+input{width:80px}button.btn{cursor:pointer}#ok{margin-top:16px;min-height:1.6em}
+</style>
+<script>
+document.getElementById('go').onclick=()=>{
+ const g=document.getElementById('g');
+ document.getElementById('ok').textContent=g.checkValidity()&&g.value?'Выбрано: '+document.getElementById('d').value+', гостей: '+g.value+'. Это демо, заявка никуда не отправляется.':'Укажите от 1 до 10 гостей.';
+};
+</script>
+<style>
+html,body{overflow-x:clip}
+.fx{will-change:transform,opacity;backface-visibility:hidden}
+#bar{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:3px;width:100%;background:#bfe0ff;box-shadow:0 0 16px 2px #4f9bff;transform-origin:left;transform:scaleX(0);z-index:9}
+</style>
+<div id="bar"></div>
+<script>
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const items=[...document.querySelectorAll('main h2,footer h2,.duo>div,.step,.frame,footer p,footer .btn')]
+  .filter(e=>!e.matches('.frame h2')).map(el=>(el.classList.add('fx'),{el,v:0}));
+ const hero=document.querySelector('.hero .in'),bar=document.getElementById('bar');
+ const clamp=n=>Math.max(0,Math.min(1,n));
+ const ease=n=>n*n*(3-2*n);
+ const top=e=>{let t=0;for(;e;e=e.offsetParent)t+=e.offsetTop;return t};
+ let y=scrollY,last=performance.now();
+ function frame(now){
+  const k=1-Math.exp(-Math.min(now-last,50)/110);last=now;
+  y+=(scrollY-y)*k;
+  const h=innerHeight,max=Math.max(1,document.documentElement.scrollHeight-h),zone=h*.32;
+  bar.style.transform='scaleX('+clamp(y/max)+')';
+  const p=clamp(y/600);
+  hero.style.transform='perspective(1000px) translate3d(0,'+y*.25+'px,'+(-p*250)+'px) rotateX('+p*18+'deg)';
+  hero.style.opacity=1-ease(p);
+  for(const it of items){
+   const el=it.el,t=top(el)-y,b=t+el.offsetHeight;
+   const inn=Math.max(clamp((h-t)/zone),clamp(1-(max-y)/220));
+   const out=clamp(b/zone);
+   const below=inn<out;
+   const d=1-ease(Math.min(inn,out)),dir=below?1:-1;
+   const side=el.matches('.step,.duo>div')?(el.offsetLeft+el.offsetWidth/2-el.parentElement.offsetLeft-el.parentElement.offsetWidth/2)/el.parentElement.offsetWidth:0;
+   el.style.transform='perspective(1100px) translate3d('+side*d*140+'px,'+dir*d*70+'px,'+(-d*260)+'px) rotateX('+(-dir*d*42)+'deg) rotateY('+side*d*45+'deg)';
+   el.style.opacity=1-d;
+  }
+  requestAnimationFrame(frame);
+ }
+ requestAnimationFrame(frame);
+}
+</script>
+<style>
+.hero{position:relative;overflow:hidden}
+.hero nav,.hero .in{position:relative;z-index:1}
+.orb{position:absolute;right:-60px;top:90px;width:clamp(240px,38vw,460px);aspect-ratio:1;perspective:900px;pointer-events:none}
+.orb i{position:absolute;inset:0;border-radius:50%;border:2px solid #bfe0ffaa;box-shadow:0 0 30px #4f9bff,inset 0 0 30px #4f9bff;animation:spin 14s linear infinite}
+.orb i:nth-child(2){inset:12%;animation-duration:10s;animation-direction:reverse}
+.orb i:nth-child(3){inset:30%;border:0;background:radial-gradient(circle at 35% 30%,#fff,#4f9bff 35%,#0d2444 75%);animation:none}
+@keyframes spin{from{transform:rotateX(70deg) rotateY(-18deg) rotateZ(0)}to{transform:rotateX(70deg) rotateY(-18deg) rotateZ(360deg)}}
+.orb i:not(:nth-child(3)):after{content:"";position:absolute;width:14px;height:14px;left:calc(50% - 7px);top:-8px;border-radius:50%;background:#fff;box-shadow:0 0 18px 6px #4f9bff}
+.run{overflow:hidden;white-space:nowrap;border-block:1px solid #ffffff33;background:#0d2444;padding:18px 0;font-size:clamp(24px,4vw,40px)}
+.run div{display:inline-flex;animation:run 24s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+.step{background-image:radial-gradient(260px at var(--mx,-300px) var(--my,-300px),#bfe0ff55,transparent)}
+.step:nth-child(odd){background-image:radial-gradient(260px at var(--mx,-300px) var(--my,-300px),#bfe0ff66,transparent),linear-gradient(150deg,#2f7fe8,#123a70 60%,#0a1526)}
+@media(max-width:600px){.orb{opacity:.55;top:50px}}
+@media(prefers-reduced-motion:reduce){.orb i,.run div{animation:none}.orb i{transform:rotateX(70deg) rotateY(-18deg)}.orb i:nth-child(3){transform:none}}
+</style>
+<script>
+document.querySelector('.hero').insertAdjacentHTML('beforeend','<div class="orb" aria-hidden="true"><i></i><i></i><i></i></div>');
+document.querySelectorAll('.step').forEach(c=>c.addEventListener('pointermove',e=>{
+ const r=c.getBoundingClientRect();
+ c.style.setProperty('--mx',e.clientX-r.left+'px');
+ c.style.setProperty('--my',e.clientY-r.top+'px');
+}));
+</script>
+<style>
+#ctl{position:fixed;right:12px;top:calc(62px + env(safe-area-inset-top,0px));z-index:10;display:flex;gap:4px;padding:5px;border-radius:40px;background:#0d2444ee;border:1px solid #ffffff44}
+#ctl button{font:400 14px Onest,system-ui,sans-serif;color:#fff;background:none;border:0;border-radius:30px;padding:8px 11px;cursor:pointer}
+#ctl button[aria-pressed=true]{background:#4f9bff;color:#07162c}
+:root[data-theme=light]{color-scheme:light;--night:#eef5ff;--deep:#bcd9ff;--text:#0a1a33;--muted:#3d5375;--line:#0a1a3330;--ice:#1559b7}
+[data-theme=light] .hero{background:radial-gradient(ellipse 45% 22% at 12% 6%,#fff,#fff9 40%,transparent),radial-gradient(ellipse 90% 60% at 20% 0,#4f9bffaa,transparent 70%),var(--night)}
+[data-theme=light] .duo>div+div{background:linear-gradient(#8cc2ff,#eef5ff)}
+[data-theme=light] .run{background:#cfe4ff;border-color:var(--line)}
+[data-theme=light] .step p{color:var(--muted)}
+[data-theme=light] .step:nth-child(odd){color:#fff;--ice:#dcefff}
+[data-theme=light] .step:nth-child(odd) p{color:#fff}
+</style>
+<div id="ctl"><button data-l="ru">RU</button><button data-l="en">EN</button><button data-l="uz">UZ</button><button id="th"></button></div>
+<script>
+(()=>{
+const T=`Орбита|Orbita|Orbita
+Записаться|Book a visit|Yozilish
+Увидьте кольца Сатурна своими глазами|See Saturn’s rings with your own eyes|Saturn halqalarini o‘z ko‘zingiz bilan ko‘ring
+Частная обсерватория за городом: телескопы, тёмное небо и астроном, который всё покажет и объяснит.|A private observatory outside the city: telescopes, dark skies and an astronomer who shows and explains everything.|Shahar tashqarisidagi xususiy rasadxona: teleskoplar, qorong‘i osmon va hammasini ko‘rsatib tushuntiradigan astronom.
+Выбрать ночь|Choose a night|Tunni tanlash
+Луна ✦ Сатурн ✦ Юпитер ✦ Туманности ✦ Галактики ✦ Астрофото ✦|Moon ✦ Saturn ✦ Jupiter ✦ Nebulae ✦ Galaxies ✦ Astrophotos ✦|Oy ✦ Saturn ✦ Yupiter ✦ Tumanliklar ✦ Galaktikalar ✦ Astrofoto ✦
+Путешествие за одну ночь|A journey in one night|Bir tunlik sayohat
+Свет идёт около секунды|Light takes about a second|Yorug‘lik taxminan bir soniyada keladi
+Луна|The Moon|Oy
+Кратеры и горы вдоль границы дня и ночи.|Craters and mountains along the line between day and night.|Kun va tun chegarasidagi kraterlar va tog‘lar.
+Больше часа|More than an hour|Bir soatdan ko‘proq
+Сатурн|Saturn|Saturn
+Кольца и крупнейший спутник, Титан.|The rings and the largest moon, Titan.|Halqalar va eng katta yo‘ldoshi Titan.
+Больше тысячи лет|More than a thousand years|Ming yildan ko‘proq
+Туманность Ориона|Orion Nebula|Orion tumanligi
+Облако газа, где рождаются звёзды.|A cloud of gas where stars are born.|Yulduzlar tug‘iladigan gaz buluti.
+Около 2,5 миллиона лет|About 2.5 million years|Taxminan 2,5 million yil
+Галактика Андромеды|Andromeda Galaxy|Andromeda galaktikasi
+Свет, который вышел в путь до появления нашего вида.|Light that set out before our species appeared.|Insoniyat paydo bo‘lishidan oldin yo‘lga chiqqan yorug‘lik.
+Небо ближе, чем кажется|The sky is closer than it seems|Osmon siz o‘ylagandan yaqinroq
+Программы|Programs|Dasturlar
+2 часа|2 hours|2 soat
+Вечер для двоих|Evening for two|Ikki kishilik oqshom
+Отдельный телескоп, пледы и горячий чай.|Your own telescope, blankets and hot tea.|Alohida teleskop, adyollar va issiq choy.
+1,5 часа|1.5 hours|1,5 soat
+Семейный выезд|Family trip|Oilaviy sayohat
+Простые объяснения и карта неба для детей.|Simple explanations and a sky map for children.|Sodda tushuntirishlar va bolalar uchun osmon xaritasi.
+4 часа|4 hours|4 soat
+Ночь астрофотографии|Astrophotography night|Astrofotografiya tuni
+Учимся снимать звёзды и увозим свои кадры.|Learn to photograph stars and take your shots home.|Yulduzlarni suratga olishni o‘rganib, o‘z kadrlaringizni olib ketasiz.
+Ближайшие ночи|Upcoming nights|Yaqin tunlar
+Январь 2027|January 2027|2027-yil yanvar
+9 января: тёмное небо, туманности и галактики|January 9: dark sky, nebulae and galaxies|9-yanvar: qorong‘i osmon, tumanliklar va galaktikalar
+16 января: Луна и Сатурн|January 16: the Moon and Saturn|16-yanvar: Oy va Saturn
+30 января: Юпитер и его спутники|January 30: Jupiter and its moons|30-yanvar: Yupiter va uning yo‘ldoshlari
+Перед поездкой|Before you go|Safardan oldin
+Оденьтесь теплее, чем кажется нужным|Dress warmer than you think you need|O‘ylaganingizdan ham issiqroq kiyining
+Приезжайте за 20 минут, чтобы глаза привыкли к темноте|Arrive 20 minutes early so your eyes adjust to the dark|Ko‘z qorong‘iga o‘rganishi uchun 20 daqiqa oldin keling
+При облаках переносим на другую дату|If it is cloudy, we move to another date|Havo bulutli bo‘lsa, boshqa kunga ko‘chiramiz
+Выберите свою ночь|Choose your night|O‘z tuningizni tanlang
+Укажите дату и число гостей.|Pick a date and the number of guests.|Sana va mehmonlar sonini tanlang.
+Дата|Date|Sana
+9 января|January 9|9-yanvar
+16 января|January 16|16-yanvar
+30 января|January 30|30-yanvar
+Гостей|Guests|Mehmonlar`.split('\n').map(r=>r.split('|'));
+const L={ru:0,en:1,uz:2},nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+while(w.nextNode()){const n=w.currentNode,s=n.nodeValue.trim(),r=T.find(x=>x[0]===s);if(r)nodes.push([n,r,n.nodeValue,s])}
+const $=id=>document.getElementById(id),save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},load=k=>{try{return localStorage.getItem(k)}catch(e){}};
+let lang=load('lang')||'ru';if(!(lang in L))lang='ru';
+function setLang(l){
+ lang=l;save('lang',l);document.documentElement.lang=l;
+ nodes.forEach(([n,r,o,s])=>n.nodeValue=o.replace(s,r[L[l]]));
+ document.title=['Орбита: обсерватория под открытым небом','Orbita: open-air observatory','Orbita: ochiq osmon ostidagi rasadxona'][L[l]];
+ document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ $('ok').textContent='';
+}
+function setTheme(t){
+ document.documentElement.dataset.theme=t;save('theme',t);
+ $('th').textContent=t==='light'?'☾':'☀';$('th').setAttribute('aria-label',t==='light'?'Dark theme':'Light theme');
+}
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+$('th').onclick=()=>setTheme(document.documentElement.dataset.theme==='light'?'dark':'light');
+$('go').onclick=()=>{
+ const g=$('g'),d=$('d').value,n=g.value;
+ $('ok').textContent=g.checkValidity()&&n?[`Выбрано: ${d}, гостей: ${n}. Это демо, заявка никуда не отправляется.`,`Selected: ${d}, guests: ${n}. This is a demo, nothing is sent.`,`Tanlandi: ${d}, mehmonlar: ${n}. Bu demo, ariza hech qayerga yuborilmaydi.`][L[lang]]:['Укажите от 1 до 10 гостей.','Enter 1 to 10 guests.','1 dan 10 gacha mehmon sonini kiriting.'][L[lang]];
+};
+setLang(lang);setTheme(load('theme')==='light'?'light':'dark');
+})();
+</script>
+<style>
+#stars{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:8}
+#fly{height:300vh;padding:0}
+.stage{position:sticky;top:0;height:100vh;height:100svh}
+.stage h2{position:absolute;bottom:8%;width:100%;text-align:center;margin:0}
+.pl{position:absolute;left:50%;top:46%;width:min(62vw,360px);aspect-ratio:1;margin:calc(min(62vw,360px)/-2) 0 0 calc(min(62vw,360px)/-2)}
+.moon,.sat b,.jup{border-radius:50%;box-shadow:inset -40px -30px 70px #000c,0 0 60px #4f9bff66}
+.moon{background:radial-gradient(circle at 30% 35%,#8d939e 0 7%,transparent 8%),radial-gradient(circle at 62% 28%,#9aa0aa 0 11%,transparent 12%),radial-gradient(circle at 55% 68%,#868c97 0 9%,transparent 10%),radial-gradient(circle at 25% 70%,#999faa 0 5%,transparent 6%),#c9ced8}
+.sat b{position:absolute;inset:18%;background:repeating-linear-gradient(172deg,#e8cf9a 0 14px,#c9a56b 14px 24px,#f3e2bb 24px 32px)}
+.sat i{position:absolute;left:-12%;right:-12%;top:30%;bottom:30%;border-radius:50%;border:22px solid #e6d3a8bb;rotate:-14deg}
+.sat i:last-child{clip-path:inset(50% -5% -5% -5%)}
+.jup{background:repeating-linear-gradient(178deg,#d9b48f 0 22px,#a8714f 22px 40px,#efdcc2 40px 62px,#bd8a66 62px 74px)}
+.jup:after{content:"";position:absolute;left:58%;top:62%;width:20%;height:11%;border-radius:50%;background:#b0482f}
+</style>
+<canvas id="stars" aria-hidden="true"></canvas>
+<script>
+(()=>{
+const c=document.getElementById('stars'),x=c.getContext('2d'),fly=document.getElementById('fly'),pl=[...fly.querySelectorAll('.pl')],pn=document.getElementById('pn');
+const names={ru:['Луна','Сатурн','Юпитер'],en:['The Moon','Saturn','Jupiter'],uz:['Oy','Saturn','Yupiter']};
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const stars=Array.from({length:110},()=>[Math.random(),Math.random(),Math.random()*1.4+.3,Math.random()*6]);
+let shot=null;
+function draw(t){
+ const W=c.width=innerWidth,H=c.height=innerHeight;
+ x.fillStyle=x.strokeStyle=document.documentElement.dataset.theme==='light'?'#2b6fd0':'#dcecff';
+ for(const [a,b,r,p] of stars){x.globalAlpha=still?.5:.35+.35*Math.sin(t/700+p);x.beginPath();x.arc(a*W,(b*H-(still?0:scrollY*r*.08))%H+((b*H-(still?0:scrollY*r*.08))%H<0?H:0),r,0,7);x.fill()}
+ if(!still&&!shot&&Math.random()<.008)shot={x:Math.random()*W,y:Math.random()*H*.5,s:t};
+ if(shot){const k=(t-shot.s)/900;if(k>1)shot=null;else{x.globalAlpha=1-k;x.lineWidth=2;x.beginPath();x.moveTo(shot.x+k*320,shot.y+k*180);x.lineTo(shot.x+k*320-80,shot.y+k*180-45);x.stroke()}}
+ const r=fly.getBoundingClientRect(),q=Math.max(0,Math.min(.999,-r.top/(r.height-H)))*3;
+ pl.forEach((el,i)=>{
+  const d=q-i;let o=0,s=.3;
+  if(d>=0&&d<1){o=Math.min(1,d*5,(1-d)*5);if(i===0&&d<.5)o=1;if(i===2&&d>.5)o=1;s=still?1:.45+d*.9}
+  el.style.opacity=o;el.style.transform='scale('+s+') rotate('+(still?0:(d-.5)*14)+'deg)';
+ });
+ pn.textContent=(names[document.documentElement.lang]||names.ru)[Math.floor(q)];
+ fly.firstElementChild.setAttribute('aria-label',pn.textContent);
+ requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+})();
+</script>
+<style>
+.sky{display:block;width:100%;border:1px solid var(--line);border-radius:4px 20px;background:#040812;color:#fff;margin:14px 0}
+#scope{position:relative;height:380px;overflow:hidden;touch-action:none;cursor:crosshair;--x:50%;--y:50%}
+#scope b{position:absolute;translate:-50% -50%;width:46px;height:46px;border-radius:50%}
+#scope:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--x) var(--y),transparent 68px,#bfe0ff 70px,#4f9bff 73px,#02040af7 90px)}
+#dip circle{cursor:pointer;fill:#fff}
+#dip circle.hit{fill:transparent}
+#dip text{fill:#bfe0ff;font-size:13px;pointer-events:none}
+#dip line{stroke:#4f9bff;stroke-width:2}
+button.btn{font:inherit;color:var(--text);cursor:pointer}
+</style>
+<script>
+(()=>{
+const G={ru:['Режим телескопа','Водите курсором или пальцем и найдите 4 объекта.','Соедини созвездие','Нажимайте на звёзды по порядку от 1 до 7.','Сначала','Найдено','Это ковш Большой Медведицы!',['Сатурн','Туманность Ориона','Галактика Андромеды','Луна']],
+en:['Telescope mode','Move your cursor or finger to find 4 objects.','Connect the constellation','Tap the stars in order from 1 to 7.','Start over','Found','That is the Big Dipper!',['Saturn','Orion Nebula','Andromeda Galaxy','The Moon']],
+uz:['Teleskop rejimi','Kursor yoki barmoq bilan 4 ta obyektni toping.','Yulduz turkumini ulang','Yulduzlarni 1 dan 7 gacha tartib bilan bosing.','Boshidan','Topildi','Bu Katta Ayiq cho‘michi!',['Saturn','Orion tumanligi','Andromeda galaktikasi','Oy']]};
+const $=id=>document.getElementById(id),L=()=>G[document.documentElement.lang]||G.ru;
+const scope=$('scope'),found=new Set();
+const objs=[[18,30,'radial-gradient(circle,#f3e2bb 35%,transparent 37%),radial-gradient(ellipse 50% 18%,transparent 70%,#e6d3a8 72% 98%,transparent)'],[78,22,'radial-gradient(circle,#ff9ad5,#7b4fd6 45%,transparent 70%)'],[62,76,'radial-gradient(ellipse 50% 22%,#fff,#8fbdf0 50%,transparent)'],[24,72,'radial-gradient(circle at 35% 35%,#eee,#8d939e 65%,transparent 68%)']]
+ .map(([a,b,bg])=>{const e=document.createElement('b');e.style.cssText=`left:${a}%;top:${b}%;background:${bg}`;scope.append(e);return e});
+const status=last=>$('found').textContent=`${L()[5]}: ${found.size}/4`+(last>=0?' ✦ '+L()[7][last]:'');
+const look=e=>{
+ const r=scope.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;
+ scope.style.setProperty('--x',px+'px');scope.style.setProperty('--y',py+'px');
+ objs.forEach((o,i)=>{if(Math.hypot(o.offsetLeft-px,o.offsetTop-py)<40){found.add(i);status(i)}});
+};
+scope.onpointermove=scope.onpointerdown=look;
+const P=[[30,55],[90,42],[140,68],[195,100],[205,165],[305,185],[338,112]],svg=$('dip');
+let n=0;
+const make=(tag,a)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const k in a)e.setAttribute(k,a[k]);svg.append(e);return e};
+const line=(a,b)=>make('line',{x1:P[a][0],y1:P[a][1],x2:P[b][0],y2:P[b][1]});
+function reset(){
+ n=0;svg.innerHTML='';$('dmsg').textContent='';
+ P.forEach(([x,y],i)=>{
+  make('circle',{cx:x,cy:y,r:5});make('text',{x:x-4,y:y-13}).textContent=i+1;
+  const hit=make('circle',{cx:x,cy:y,r:20,class:'hit',tabindex:0,role:'button','aria-label':i+1});
+  const go=()=>{if(i!==n)return;if(n){const l=line(n-1,n);svg.prepend(l)}n++;if(n===7){svg.prepend(line(6,3));$('dmsg').textContent=L()[6]}};
+  hit.onclick=go;hit.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};
+ });
+}
+function text(){
+ document.querySelectorAll('[data-g]').forEach(e=>e.textContent=L()[e.dataset.g]);
+ status(-1);if(n===7)$('dmsg').textContent=L()[6];
+}
+$('again').onclick=reset;reset();text();
+new MutationObserver(text).observe(document.documentElement,{attributeFilter:['lang']});
+})();
+</script>
+<style>
+#menu{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;gap:22px;overflow-x:auto;justify-content:safe center;padding:12px 16px;background:var(--night);border-block:1px solid var(--line);white-space:nowrap;font-size:15px}
+#price,#faq,#prog,#games{scroll-margin-top:60px}
+details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-size:19px}details p{color:var(--muted);margin-top:8px}
+</style>
+<script>
+(()=>{
+const M={
+ru:['Программы','Цены','Игры','Вопросы','Запись','Вечер для двоих','400 000 сум за пару','Семейный выезд','150 000 сум за гостя','Ночь астрофотографии','300 000 сум за гостя','Цены примерные.','Можно ли с детьми?','Да, для детей есть семейный выезд.','Что надеть?','Тёплую одежду и удобную обувь: ночью холоднее, чем кажется.','Что будет при облаках?','Переносим на другую дату.','✦ ИИ-помощник','Здравствуйте! Спросите о программах, ценах или датах.','Ваш вопрос','Думаю…','ИИ сейчас недоступен. Ответы есть в разделах «Цены» и «Вопросы».'],
+en:['Programs','Prices','Games','FAQ','Booking','Evening for two','400,000 UZS per couple','Family trip','150,000 UZS per guest','Astrophotography night','300,000 UZS per guest','Prices are examples.','Can I bring children?','Yes, there is a family trip for them.','What should I wear?','Warm clothes and comfortable shoes: nights are colder than you expect.','What if it is cloudy?','We move to another date.','✦ AI assistant','Hello! Ask me about programs, prices or dates.','Your question','Thinking…','The AI is unavailable right now. See the Prices and FAQ sections.'],
+uz:['Dasturlar','Narxlar','O‘yinlar','Savollar','Yozilish','Ikki kishilik oqshom','Juftlik uchun 400 000 so‘m','Oilaviy sayohat','Har bir mehmon uchun 150 000 so‘m','Astrofotografiya tuni','Har bir mehmon uchun 300 000 so‘m','Narxlar taxminiy.','Bolalar bilan kelsa bo‘ladimi?','Ha, ular uchun oilaviy sayohat bor.','Nima kiyish kerak?','Issiq kiyim va qulay poyabzal: tunda siz o‘ylagandan sovuqroq.','Havo bulutli bo‘lsa-chi?','Boshqa kunga ko‘chiramiz.','✦ AI yordamchi','Salom! Dasturlar, narxlar yoki sanalar haqida so‘rang.','Savolingiz','O‘ylayapman…','AI hozir ishlamayapti. Narxlar va Savollar bo‘limlariga qarang.']};
+const $=id=>document.getElementById(id),L=()=>M[document.documentElement.lang]||M.ru;
+const sec=el=>el&&el.closest('section');
+const prog=sec([...document.querySelectorAll('main h2')].find(h=>/Программы|Programs|Dasturlar/.test(h.textContent)));if(prog)prog.id='prog';
+sec($('scope')).id='games';
+const text=()=>document.querySelectorAll('[data-m]').forEach(e=>e.textContent=L()[e.dataset.m]);
+new MutationObserver(text).observe(document.documentElement,{attributeFilter:['lang']});text();
+})();
+</script>
+<style>
+#sys{display:block;width:100%;height:420px;margin-top:14px;border:1px solid var(--line);border-radius:4px 20px;background:#040812;touch-action:pan-y;cursor:grab}
+#warp{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:12}
+</style>
+<canvas id="warp" aria-hidden="true"></canvas>
+<script>
+(()=>{
+const S={ru:['3D солнечная система','Проведите по ней, чтобы повернуть. Размеры и расстояния условные.'],en:['3D Solar System','Drag to rotate. Sizes and distances are not to scale.'],uz:['3D Quyosh tizimi','Aylantirish uchun suring. O‘lcham va masofalar shartli.']};
+const text=()=>document.querySelectorAll('[data-s]').forEach(e=>e.textContent=(S[document.documentElement.lang]||S.ru)[e.dataset.s]);
+new MutationObserver(text).observe(document.documentElement,{attributeFilter:['lang']});text();
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const c=document.getElementById('sys'),x=c.getContext('2d');
+const P=[['#b9b2a8',4],['#e8c48a',6],['#4f9bff',7],['#e0704a',5],['#d9a878',14],['#e6d3a8',12],['#9fe3e8',9],['#5a7dff',9]];
+let spin=0,tilt=.45,drag=null,t=0;
+c.onpointerdown=e=>{drag=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId)};
+c.onpointerup=c.onpointercancel=()=>drag=null;
+c.onpointermove=e=>{if(!drag)return;spin+=(e.clientX-drag[0])*.008;tilt=Math.max(.15,Math.min(1.3,tilt+(e.clientY-drag[1])*.005));drag=[e.clientX,e.clientY]};
+function ball(px,py,r,col){const g=x.createRadialGradient(px-r*.35,py-r*.35,r*.1,px,py,r);g.addColorStop(0,'#fff');g.addColorStop(.35,col);g.addColorStop(1,'#050a18');x.fillStyle=g;x.beginPath();x.arc(px,py,r,0,7);x.fill()}
+function draw(){
+ requestAnimationFrame(draw);
+ const b=c.getBoundingClientRect();if(b.bottom<0||b.top>innerHeight)return;
+ const W=c.clientWidth,H=c.clientHeight;if(c.width!==W||c.height!==H){c.width=W;c.height=H}
+ x.clearRect(0,0,W,H);if(!still)t+=.008;
+ const R=Math.min(W/2-16,330),f=700;
+ const pr=(a,d)=>{const X=Math.cos(a+spin)*d,Z=Math.sin(a+spin)*d,k=f/(f+Z*Math.cos(tilt));return[W/2+X*k,H/2+Z*Math.sin(tilt)*k,k,Z]};
+ const list=[{z:0,f:()=>{x.shadowColor='#ffb43c';x.shadowBlur=45;ball(W/2,H/2,22,'#ffb43c');x.shadowBlur=0}}];
+ P.forEach(([col,r],i)=>{
+  const d=R*(.19+i*.115);
+  x.strokeStyle='#4f9bff44';x.beginPath();
+  for(let n=0;n<=72;n++){const p=pr(n/72*6.2832,d);n?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])}
+  x.stroke();
+  const [px,py,k,z]=pr(t*(2.4/(i+1))+i*2.1,d);
+  list.push({z,f:()=>{const s=r*k*Math.min(1,W/600+.35);ball(px,py,s,col);if(i===5){x.strokeStyle='#e6d3a8';x.lineWidth=2;x.beginPath();x.ellipse(px,py,s*2,s*.6,-.3,0,7);x.stroke();x.lineWidth=1}}});
+ });
+ list.sort((a,b)=>b.z-a.z).forEach(o=>o.f());
+}
+draw();
+const w=document.getElementById('warp'),y=w.getContext('2d');
+let start=0;
+function warp(now){
+ const k=(now-start)/900,W=w.width,H=w.height;y.clearRect(0,0,W,H);
+ if(k>=1)return;
+ y.strokeStyle='#bfe0ff';y.lineWidth=2;y.globalAlpha=Math.sin(Math.max(0,k)*3.14);
+ for(let i=0;i<150;i++){const a=i*2.39996,d=((i*53)%97/97+k*1.6)%1.6*Math.max(W,H)*.6,l=d*.3*k;y.beginPath();y.moveTo(W/2+Math.cos(a)*d,H/2+Math.sin(a)*d);y.lineTo(W/2+Math.cos(a)*(d+l),H/2+Math.sin(a)*(d+l));y.stroke()}
+ requestAnimationFrame(warp);
+}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{if(still)return;w.width=innerWidth;w.height=innerHeight;start=performance.now();requestAnimationFrame(warp)}));
+})();
+</script>
+<style>
+#fly .pl{background:none;box-shadow:none;width:min(66vw,460px);margin:calc(min(66vw,460px)/-2) 0 0 calc(min(66vw,460px)/-2)}
+#fly .pl:after{display:none}
+#fly .pl canvas{display:block;width:100%;height:100%}
+#fly .sat canvas{width:150%;height:150%;margin:-25% 0 0 -25%}
+</style>
+<script>
+(()=>{
+const hash=(x,y,z)=>{let h=Math.imul(x,374761393)^Math.imul(y,668265263)^Math.imul(z,1440662683);h=Math.imul(h^h>>>13,1274126177);return((h^h>>>16)>>>0)/4294967295};
+const mix=(a,b,t)=>a+(b-a)*t,cl=v=>v<0?0:v>1?1:v;
+function noise(x,y,z){
+ const X=Math.floor(x),Y=Math.floor(y),Z=Math.floor(z);let a=x-X,b=y-Y,c=z-Z;
+ a*=a*(3-2*a);b*=b*(3-2*b);c*=c*(3-2*c);
+ const f=(k)=>mix(mix(hash(X,Y,Z+k),hash(X+1,Y,Z+k),a),mix(hash(X,Y+1,Z+k),hash(X+1,Y+1,Z+k),a),b);
+ return mix(f(0),f(1),c);
+}
+const fbm=(x,y,z,n)=>{let s=0,a=.5;for(let i=0;i<n;i++){s+=a*noise(x,y,z);x*=2.03;y*=2.03;z*=2.03;a*=.5}return s};
+const ramp=(S,t)=>{t=cl(t)*(S.length-1);const i=Math.min(S.length-2,t|0),f=t-i;return[0,1,2].map(k=>mix(S[i][k],S[i+1][k],f))};
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const craters=Array.from({length:240},(_,i)=>{const z=rnd()*2-1,a=rnd()*6.2832,q=Math.sqrt(1-z*z);return[q*Math.cos(a),q*Math.sin(a),z,i<6?.14+rnd()*.1:.015+Math.pow(rnd(),3)*.09]});
+const J=[[120,86,66],[226,207,180],[172,112,78],[240,228,208],[190,142,108],[232,214,188],[150,105,82],[222,200,170],[128,100,86]];
+const S=[[140,124,100],[206,180,134],[232,210,166],[196,166,122],[240,222,180],[214,190,146],[228,204,158],[170,150,118]];
+function moon(x,y,z){
+ const sea=cl((fbm(x*1.7+4,y*1.7,z*1.7,5)-.48)*7);
+ let v=mix(176,92,sea)+(fbm(x*9,y*9,z*9,4)-.47)*70,h=fbm(x*14,y*14,z*14,3)*.012;
+ for(const [a,b,c,r] of craters){
+  const d2=(x-a)**2+(y-b)**2+(z-c)**2;if(d2>r*r*2.6)continue;
+  const d=Math.sqrt(d2)/r;
+  if(d<1){h-=(1-d*d)*r*.22;v-=8*(1-d)}
+  const rim=Math.exp(-((d-1)**2)*22);h+=rim*r*.09;v+=rim*22;
+ }
+ return[[v,v,v*1.02],h];
+}
+function gas(S,x,y,z,k,spot){
+ let w=(fbm(x*3,y*9,z*3,5)-.47)*k,lx=x,ly=y;
+ if(spot){const dx=x-.32,dy=y+.36,d=Math.hypot(dx/.2,dy/.11);if(d<1.7&&z>0){const a=Math.max(0,1.7-d)*2.6;lx=.32+dx*Math.cos(a)-dy*Math.sin(a);ly=-.36+dx*Math.sin(a)+dy*Math.cos(a);w+=(fbm(lx*14,ly*14,z*6,4)-.47)*.1}}
+ const t=y+w,i=t*3.4+Math.sin(t*11)*.35;
+ let col=ramp(S,Math.abs(((i%2)+2)%2-1)*.75+fbm(1,t*14,2,3)*.3);
+ const fine=(fbm(lx*14,(ly+w)*30,z*14,3)-.45)*34;col=col.map(v=>v+fine);
+ if(spot&&z>0){const d=Math.hypot((x-.32)/.2,(y+.36)/.11);if(d<1){const m=cl((1-d)*2.5),sw=fbm(lx*18,ly*30,z,4)*90-40;col=[mix(col[0],178+sw,m),mix(col[1],86+sw*.7,m),mix(col[2],58+sw*.4,m)]}}
+ const pole=cl((Math.abs(y)-.7)*3);return col.map(v=>mix(v,v*.62,pole));
+}
+const L=[-.55,.38,.74];
+function render(type){
+ const sat=type==='sat',N=innerWidth<600?(sat?800:600):(sat?1100:800),cv=document.createElement('canvas');cv.width=cv.height=N;
+ const g=cv.getContext('2d'),im=g.createImageData(N,N),D=im.data;
+ const R=sat?N/4.9:N/2-2,tl=.38,roll=-.22,ct=Math.cos(tl),st=Math.sin(tl),cr=Math.cos(roll),sr=Math.sin(roll);
+ const n=[-sr*ct,cr*ct,st],light=L;
+ for(let py=0;py<N;py++)for(let px=0;px<N;px++){
+  const x=(px+.5-N/2)/R,y=(N/2-py-.5)/R,d=x*x+y*y;
+  let r=0,gr=0,b=0,a=0,z=-9;
+  if(d<1){
+   z=Math.sqrt(1-d);const edge=cl((1-Math.sqrt(d))*R);
+   let col,lum=x*light[0]+y*light[1]+z*light[2];
+   if(type==='moon'){
+    const [c,h]=moon(x,y,z),e=.004;
+    const dh=(moon(x+light[0]*e,y+light[1]*e,z)[1]-h)/e;
+    col=c;lum=cl(lum-dh*.7*(1-lum*.5));
+   }else{
+    let ox=x,oy=y,oz=z;
+    if(sat){ox=x*cr+y*sr;const yy=-x*sr+y*cr;oy=yy*ct+z*st;oz=-yy*st+z*ct}
+    col=gas(sat?S:J,ox,oy,oz,sat?.05:.13,!sat);lum=cl(lum*.95+.06)*(.45+.55*Math.sqrt(z));
+    if(sat){const s=-(x*n[0]+y*n[1]+z*n[2])/(light[0]*n[0]+light[1]*n[1]+light[2]*n[2]);if(s>0){const q=Math.hypot(x+light[0]*s,y+light[1]*s,z+light[2]*s);if(q>1.25&&q<2.27&&!(q>1.95&&q<2.03))lum*=.45}}
+   }
+   const k=.05+lum*1.08;r=col[0]*k;gr=col[1]*k;b=col[2]*k;a=edge;
+  }
+  if(sat){
+   const rz=-(x*n[0]+y*n[1])/n[2],q=Math.hypot(x,y,rz);
+   if(q>1.25&&q<2.27&&(d>=1||rz>z)){
+    let op=q<1.53?.28:q<1.95?.93:q<2.03?.06:.72;
+    op*=.55+fbm(q*38,.5,.5,4)*.75;if(q>2.19&&q<2.21)op*=.2;op=cl(op);
+    const tone=.7+fbm(q*17,3,1,4)*.55,proj=x*light[0]+y*light[1]+rz*light[2];
+    const sh=(proj<0&&q*q-proj*proj<1)?.18:1;
+    const c=[220*tone*sh,198*tone*sh,162*tone*sh],o=op+a*(1-op);
+    r=(c[0]*op+r*a*(1-op))/o;gr=(c[1]*op+gr*a*(1-op))/o;b=(c[2]*op+b*a*(1-op))/o;a=o;
+   }
+  }
+  const i=(py*N+px)*4;D[i]=r;D[i+1]=gr;D[i+2]=b;D[i+3]=a*255;
+ }
+ g.putImageData(im,0,0);return cv;
+}
+['moon','sat','jup'].forEach((t,i)=>setTimeout(()=>{const el=document.querySelector('#fly .'+t);el.replaceChildren(render(t))},200+i*250));
+})();
+</script>
+<style>
+@media(max-width:600px){
+#menu{gap:0;justify-content:space-between;padding:0 6px;font-size:13px}
+#menu a{padding:14px 5px}
+#ctl{top:auto;right:auto;left:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));padding:3px;gap:0}
+#ctl button{min-width:40px;min-height:40px;padding:6px 8px}
+#fly .pl{width:82vw;margin:-41vw 0 0 -41vw}
+#fly .sat canvas{width:128%;height:128%;margin:-14% 0 0 -14%}
+body{padding-bottom:64px}
+}
+input,select{font-size:16px!important}
+</style>
+</body>
+</html>
